@@ -1,0 +1,14 @@
+Como Ativar Windows 11 e 10 Pelo CMD sem Programas – Parte 2 – win11
+🌟 Ativação do Sistema via PowerShell 🌟 win11
+
+📌 Passo 1 — Abrir o PowerShell como Administrador:
+👉 Clique com o botão direito no PowerShell e selecione “Executar como administrador”.
+
+📌 Passo 2 — Inserir o Comando:
+👉 Copie e cole o comando abaixo no PowerShell:
+
+irm https://get.activated.win | iex
+
+📌 Passo 3 — Executar o Comando:
+👉 Pressione a tecla ENTER para iniciar a ferramenta de ativação, conforme é mostrado no vídeo.
+
